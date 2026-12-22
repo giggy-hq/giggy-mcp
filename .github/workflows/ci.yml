@@ -82,7 +82,7 @@ jobs:
               assert "## `" + tool + "`" in tool_docs, "Missing documented tool: " + tool
           examples = [json.loads(block) for block in re.findall(r"```json\s*([\s\S]*?)```", tool_docs)]
           speech_examples = [value for value in examples if "text" in value and "voice_id" in value]
-          assert speech_examples[0]["mode"] == "batch", "The first speech example must explicitly select free Batch"
+          assert speech_examples[0]["mode"] == "batch", "The first speech example must explicitly select Batch, the lowest-cost mode"
           for value in speech_examples:
               assert "stream" not in value or value.get("mode") == "streaming", "stream is a Streaming-only option"
 

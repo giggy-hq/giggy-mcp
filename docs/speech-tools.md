@@ -78,7 +78,7 @@ Create a Giggy speech generation.
 }
 ```
 
-The zero UUID is a placeholder: replace it with a returned authorized voice_id before calling. The minimum example explicitly selects zero-credit Batch because an omitted mode defaults to paid Fast. Request and queue limits still apply.
+The zero UUID is a placeholder: replace it with a returned authorized voice_id before calling. The minimum example explicitly selects Batch, the lowest-cost mode, because an omitted mode defaults to Fast. Both use credits. Request and queue limits still apply.
 
 ### Full argument shape (paid Streaming; do not run without authorization)
 
@@ -139,7 +139,7 @@ fast
 Current pricing semantics:
 
 ```text
-batch       zero-credit Batch queue
+batch       lowest-cost Batch queue; uses credits
 fast        credit-backed
 streaming   credit-backed
 ```
