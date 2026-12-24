@@ -16,7 +16,7 @@ The authenticated `tools/list` endpoint was checked on 2026-10-13. It returned `
 
 ## GitHub ownership
 
-The public repository is [giggy-ai/giggy-mcp](https://github.com/giggy-ai/giggy-mcp). The former owner remains in the Registry identity for the existing listing; repository transfers do not rewrite published Registry identifiers.
+The public repository is [giggy-hq/giggy-mcp](https://github.com/giggy-hq/giggy-mcp). The former owner remains in the Registry identity for the existing listing; repository transfers do not rewrite published Registry identifiers.
 
 ## Official MCP Registry
 

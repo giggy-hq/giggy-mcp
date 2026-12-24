@@ -5,7 +5,7 @@
   "description": "Giggy speech tools for AI agents: discover voices, generate speech and transcribe recordings.",
   "websiteUrl": "https://giggy.ai/docs/speech-api",
   "repository": {
-    "url": "https://github.com/giggy-ai/giggy-mcp",
+    "url": "https://github.com/giggy-hq/giggy-mcp",
     "source": "github"
   },
   "version": "1.0.3",

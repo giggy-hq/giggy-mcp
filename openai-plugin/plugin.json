@@ -8,7 +8,7 @@
     "url": "https://giggy.ai"
   },
   "homepage": "https://giggy.ai/docs/speech-api",
-  "repository": "https://github.com/giggy-ai/giggy-mcp",
+  "repository": "https://github.com/giggy-hq/giggy-mcp",
   "license": "ISC",
   "keywords": [
     "text-to-speech",
