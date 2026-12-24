@@ -1,6 +1,6 @@
 # Giggy MCP — text-to-speech and recorded transcription for AI agents
 
-[![MCP Docs CI](https://github.com/giggy-ai/giggy-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/giggy-ai/giggy-mcp/actions/workflows/ci.yml)
+[![MCP Docs CI](https://github.com/giggy-hq/giggy-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/giggy-hq/giggy-mcp/actions/workflows/ci.yml)
 
 Giggy MCP is a remote Streamable HTTP Model Context Protocol (MCP) server for using Giggy text-to-speech and recorded-audio speech-to-text from coding agents and AI clients.
 
@@ -27,7 +27,7 @@ A public registry listing, plugin submission, and approved plugin publication ar
 ### Agent Skill — Codex and Claude Code
 
 ```bash
-npx skills add giggy-ai/giggy-mcp --skill giggy-speech
+npx skills add giggy-hq/giggy-mcp --skill giggy-speech
 ```
 
 The skill guides TTS, recorded STT, live microphone WebSocket STT, SDK and Pipecat integrations without requiring an MCP connection. Executing MCP tools still requires an authenticated connection. Check the current package and workflow guide at https://giggy.ai/llms-full.txt before implementing.
@@ -35,7 +35,7 @@ The skill guides TTS, recorded STT, live microphone WebSocket STT, SDK and Pipec
 ### Claude Code plugin
 
 ```bash
-claude plugin marketplace add giggy-ai/giggy-mcp
+claude plugin marketplace add giggy-hq/giggy-mcp
 claude plugin install giggy-speech@giggy
 ```
 
@@ -59,7 +59,7 @@ and return the completed audio URL."
 
 - [Official MCP Registry](https://registry.modelcontextprotocol.io)
 - [Speech API docs](https://giggy.ai/docs/speech-api)
-- [Runnable examples](https://github.com/giggy-ai/giggy-examples)
+- [Runnable examples](https://github.com/giggy-hq/giggy-examples)
 - [Directory submission status](docs/directory-submission.md)
 
 ## Choose guidance, tool execution or publication
@@ -155,7 +155,7 @@ get_speech_generation
 transcribe_audio
 ```
 
-Read the connected server's tool schemas before calling these tools. Recorded transcription is asynchronous admission, followed by durable status/result retrieval. MCP does not transport live microphone frames; use the [Python](https://github.com/giggy-ai/giggy-python#live-microphone-pcm-session) or [Node.js SDK](https://github.com/giggy-ai/giggy-js#live-microphone-pcm-session) for that workflow.
+Read the connected server's tool schemas before calling these tools. Recorded transcription is asynchronous admission, followed by durable status/result retrieval. MCP does not transport live microphone frames; use the [Python](https://github.com/giggy-hq/giggy-python#live-microphone-pcm-session) or [Node.js SDK](https://github.com/giggy-hq/giggy-js#live-microphone-pcm-session) for that workflow.
 
 ## Transcribe recorded audio with a coding assistant
 
@@ -420,7 +420,7 @@ https://api.giggy.ai/v1/openapi.json
 Runnable examples:
 
 ```text
-https://github.com/giggy-ai/giggy-examples
+https://github.com/giggy-hq/giggy-examples
 ```
 
 Pricing:
@@ -432,5 +432,5 @@ https://giggy.ai/pricing
 
 Official SDK and runnable examples:
 
-- [Giggy JavaScript/TypeScript SDK](https://github.com/giggy-ai/giggy-js)
-- [Giggy integration examples](https://github.com/giggy-ai/giggy-examples)
+- [Giggy JavaScript/TypeScript SDK](https://github.com/giggy-hq/giggy-js)
+- [Giggy integration examples](https://github.com/giggy-hq/giggy-examples)

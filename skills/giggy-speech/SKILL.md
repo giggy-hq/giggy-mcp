@@ -17,7 +17,7 @@ Use when a task involves Giggy text-to-speech, recorded transcription, live micr
 - Developer tool chooser: https://giggy.ai/docs/speech-api#api-developer-tools
 - API reference: https://giggy.ai/docs/api-reference
 - Live input: https://giggy.ai/docs/speech-api#api-stt-low-latency
-- Setup and dated publication status: https://github.com/giggy-ai/giggy-mcp
+- Setup and dated publication status: https://github.com/giggy-hq/giggy-mcp
 
 Choose the requested surface before writing code. Check published package versions, the installed package's method reference and the actual connected tool schema. Historical transport/version notes are not current install recommendations. For code-only tasks, write and validate code without uploading audio or creating live paid sessions.
 
